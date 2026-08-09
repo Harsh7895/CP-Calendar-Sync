@@ -134,7 +134,7 @@ CI runs both automatically on every push/PR — see `.github/workflows/ci.yml`.
 
 ## Roadmap
 
-This repo implements the plan's V1 → V1.2 scope end-to-end (Google login, Codeforces + LeetCode sync, automatic background re-sync) plus the settings/prep-review-block features from V2, applied early since the provider/schema design already supports them. Deliberately not yet built (see `Plan.txt` and `HLD.md` §9 for rationale):
+This repo implements the plan's V1 → V1.2 scope end-to-end (Google login, Codeforces + LeetCode sync, automatic background re-sync) plus the settings/prep-review-block features from V2, applied early since the provider/schema design already supports them. Deliberately not yet built :
 
 - AtCoder / CodeChef / HackerRank providers (stubs exist, disabled by default)
 - Contest performance/rating tracking dashboard
